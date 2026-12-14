@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!--
+  MI PÁGINA DE JUEGOS: versión para aprender
+  ------------------------------------------
+  Un archivo HTML tiene tres partes:
+    1. HTML  = el contenido (títulos, textos, botones)
+    2. CSS   = el diseño (colores, tamaños, espacios), va dentro de <style>
+    3. JS    = la lógica (no lo usamos todavía)
+
+  Todo lo que está entre <!-- y --> es un comentario: el navegador lo ignora.
+  Úsalos para escribirte notas.
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Esta línea hace que la página se vea bien en el celular. No la borres. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Lo que aparece en la pestaña del navegador -->
+  <title>Mis juegos</title>
+
+  <style>
+    /* ============ 1. COLORES (cámbialos para probar) ============
+       Los colores se escriben en código hexadecimal, por ejemplo #ef4444.
+       Busca "selector de color hex" en internet para encontrar los que te gusten. */
+    :root {
+      --fondo: #E96363;     /* el color de fondo de toda la página */
+      --tarjeta: #B14A4A;   /* el color de cada tarjeta de juego */
+      --texto: #1D1A1A;     /* el color del texto dentro de las tarjetas */
+      --acento: #FFFFFF;    /* el color de los botones */
+    }
+
+    /* ============ 2. LA PÁGINA EN GENERAL ============ */
+    body {
+      margin: 0;                        /* quita el borde blanco por defecto */
+      font-family: system-ui, sans-serif;
+      background: var(--fondo);         /* usa el color de arriba */
+      color: #030000;                   /* texto blanco fuera de las tarjetas */
+    }
+
+    /* ============ 3. EL TÍTULO DE ARRIBA ============ */
+    header {
+      padding: 32px 20px 8px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;                /* rem = tamaño relativo al texto normal */
+    }
+    header p {
+      margin: 8px 0 0;
+      opacity: 0.85;                    /* 1 = normal, 0 = invisible */
+    }
+
+    /* ============ 4. LA CUADRÍCULA DE JUEGOS ============
+       "grid" acomoda las tarjetas en filas y columnas.
+       Con auto-fit, en el celular quedan una debajo de otra
+       y en pantallas grandes se ponen una al lado de otra. */
+    .juegos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;                        /* espacio entre tarjetas */
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* ============ 5. CADA TARJETA ============ */
+    .tarjeta {
+      background: var(--tarjeta);
+      color: var(--texto);
+      border-radius: 20px;              /* esquinas redondeadas */
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);   /* la sombra */
+    }
+    .tarjeta .icono {
+      font-size: 3rem;                  /* el emoji grande de arriba */
+    }
+    .tarjeta h2 {
+      margin: 8px 0;
+    }
+    .tarjeta p {
+      margin: 0 0 16px;
+      line-height: 1.4;                 /* espacio entre renglones */
+    }
+
+    /* La tarjeta de "próximamente" tiene borde punteado y sin relleno */
+    .tarjeta.pronto {
+      background: transparent;
+      color: #ffffff;
+      border: 3px dashed rgba(255, 255, 255, 0.6);
+      box-shadow: none;
+    }
+
+    /* ============ 6. LOS BOTONES ============
+       Un enlace (<a>) con la clase "boton" se ve como botón. */
+    .boton {
+      display: inline-block;
+      padding: 12px 18px;
+      margin: 0 6px 8px 0;
+      background: var(--acento);
+      color: #000000;
+      text-decoration: none;            /* quita el subrayado */
+      font-weight: bold;
+      border-radius: 12px;
+    }
+    .boton.secundario {                 /* una variante: solo borde */
+      background: transparent;
+      color: var(--acento);
+      border: 2px solid var(--acento);
+    }
+
+    /* ============ 7. EL PIE DE PÁGINA ============ */
+    footer {
+      text-align: center;
+      padding: 24px;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============ ENCABEZADO ============
+       <h1> es el título principal. <p> es un párrafo. -->
+  <header>
+    <h1>Mis juegos</h1>
+    <p>Juegos que hago desde mi celular</p>
+  </header>
+
+  <!-- ============ LISTA DE JUEGOS ============
+       Cada <div class="tarjeta"> es un juego.
+       Para agregar otro, copia una tarjeta completa y pégala debajo. -->
+  <main class="juegos">
+
+    <!-- JUEGO 1 -->
+    <div class="tarjeta">
+      <div class="icono">📦</div>
+      <h2>Ajustes de todo</h2>
+      <p>Configura una Coca-Cola, una pizza, fidget toys y más, y arma tu paquete.</p>
+
+      <!-- href es la dirección a la que lleva el botón.
+           1) Cambia el primer enlace por el link de tu juego en internet.
+           2) Cambia el "#" del segundo por el enlace de descarga de tu APK. -->
+      <a class="boton" href="Ajustes de todo (1).html">Jugar</a>
+      <a class="boton secundario" href="#">Descargar APK</a>
+    </div>
+
+      <!-- JUEGO 2 -->
+    <div class="tarjeta">
+      <div class="icono">🏎️</div>
+      <h2>Racers</h2>
+      <p>Corre Carreras con tu auto De Formula 1! Supera misiones, pistas, compra autos y mas!</p>
+      
+      <!-- href es la dirección a la que lleva el botón.
+           1) Cambia el primer enlace por el link de tu juego en internet.
+           2) Cambia el "#" del segundo por el enlace de descarga de tu APK. -->
+      <a class="boton" href=""></a>
+      <a class="boton secundario" href="#">Proximamente...</a>
+    </div>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer>
+    Hecho por Jeronimo Gilli
+  </footer>
+
+  <!--
+    RETOS PARA PRACTICAR (de fácil a difícil)
+    1. Cambia el título "Mis juegos" por el nombre que quieras.
+    2. Cambia --fondo y --acento arriba por otros colores y mira qué pasa.
+    3. Copia la tarjeta del juego 1 y crea una tercera con otro juego.
+    4. Cambia border-radius de .tarjeta a 0 y luego a 40px.
+    5. Agrega tu ícono: guarda icono-512.png junto a este archivo y escribe
+       <img src="icono-512.png" width="96" al
+  -->
+
+</body>
+</html>
