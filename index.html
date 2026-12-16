@@ -7,25 +7,23 @@
     2. CSS   = el diseño (colores, tamaños, espacios), va dentro de <style>
     3. JS    = la lógica (no lo usamos todavía)
 
-  Todo lo que está entre <!-- y --> es un comentario: el navegador lo ignora.
-  Úsalos para escribirte notas.
--->
+  Todo lo que está entre <!-- y -->         
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <!-- Esta línea hace que la página se vea bien en el celular. No la borres. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Lo que aparece en la pestaña del navegador -->
-  <title>Mis juegos</title>
+  <title>Multigames</title>
 
   <style>
     /* ============ 1. COLORES (cámbialos para probar) ============
        Los colores se escriben en código hexadecimal, por ejemplo #ef4444.
        Busca "selector de color hex" en internet para encontrar los que te gusten. */
     :root {
-      --fondo: #E96363;     /* el color de fondo de toda la página */
-      --tarjeta: #B14A4A;   /* el color de cada tarjeta de juego */
-      --texto: #1D1A1A;     /* el color del texto dentro de las tarjetas */
+      --fondo: #3F3939;     /* el color de fondo de toda la página */
+      --tarjeta: #2316168C;   /* el color de cada tarjeta de juego */
+      --texto: #FFFEFE;     /* el color del texto dentro de las tarjetas */
       --acento: #FFFFFF;    /* el color de los botones */
     }
 
@@ -34,7 +32,7 @@
       margin: 0;                        /* quita el borde blanco por defecto */
       font-family: system-ui, sans-serif;
       background: var(--fondo);         /* usa el color de arriba */
-      color: #030000;                   /* texto blanco fuera de las tarjetas */
+      color: #FFFFFF;                   /* texto blanco fuera de las tarjetas */
     }
 
     /* ============ 3. EL TÍTULO DE ARRIBA ============ */
@@ -123,8 +121,8 @@
   <!-- ============ ENCABEZADO ============
        <h1> es el título principal. <p> es un párrafo. -->
   <header>
-    <h1>Mis juegos</h1>
-    <p>Juegos que hago desde mi celular</p>
+    <h1>Multigames</h1>
+    <p>Juegos que puedes jugar desde tu celular!</p>
   </header>
 
   <!-- ============ LISTA DE JUEGOS ============
@@ -147,8 +145,20 @@
       <!-- JUEGO 2 -->
     <div class="tarjeta">
       <div class="icono">🏎️</div>
-      <h2>Racers</h2>
-      <p>Corre Carreras con tu auto De Formula 1! Supera misiones, pistas, compra autos y mas!</p>
+      <h2>Formula 1</h2>
+      <p>Corre Carreras con tu auto De Formula 1 y Supera a corredores lo mas rápido que puedas!</p>
+      
+      <!-- href es la dirección a la que lleva el botón.
+           1) Cambia el primer enlace por el link de tu juego en internet.
+           2) Cambia el "#" del segundo por el enlace de descarga de tu APK. -->
+      <a class="boton" href="f1.html">Jugar</a>
+    </div>
+    
+          <!-- JUEGO 3 -->
+    <div class="tarjeta">
+      <div class="icono">🚚</div>
+      <h2>Entrega Libre</h2>
+      <p>Entrega paquetes que te ordenaron! cruza calles, tiendas hasta viaja a otras ciudades! </p>
       
       <!-- href es la dirección a la que lleva el botón.
            1) Cambia el primer enlace por el link de tu juego en internet.
@@ -158,18 +168,8 @@
 
   <!-- ============ PIE DE PÁGINA ============ -->
   <footer>
-    Hecho por Jeronimo Gilli
+    
   </footer>
-
-  <!--
-    RETOS PARA PRACTICAR (de fácil a difícil)
-    1. Cambia el título "Mis juegos" por el nombre que quieras.
-    2. Cambia --fondo y --acento arriba por otros colores y mira qué pasa.
-    3. Copia la tarjeta del juego 1 y crea una tercera con otro juego.
-    4. Cambia border-radius de .tarjeta a 0 y luego a 40px.
-    5. Agrega tu ícono: guarda icono-512.png junto a este archivo y escribe
-       <img src="icono-512.png" width="96" al
-  -->
 
 </body>
 </html>
