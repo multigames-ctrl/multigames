@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>F1 desde arriba</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#2f7d3b;touch-action:none;user-select:none;-webkit-user-select:none;font-family:system-ui,sans-serif}
+canvas{display:block;width:100%;height:100%}
+.bt{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));width:72px;height:72px;border-radius:50%;border:3px solid rgba(255,255,255,.85);background:rgba(0,0,0,.35);color:#fff;font:800 13px system-ui;touch-action:none;-webkit-tap-highlight-color:transparent}
+.bt:active{background:rgba(255,255,255,.35)}
+#l{left:12px}#r{left:92px}#b{right:92px;border-color:#f87171}#g{right:12px;border-color:#4ade80}
+#res{display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);color:#fff;text-align:center;padding-top:12vh;overflow:auto}
+#res h2{font-size:30px;margin:0 0 12px}#res p{margin:6px 0;font-size:20px}#res .me{color:#facc15;font-weight:800}
+#res button,#res a{display:inline-block;margin:16px 6px 0;padding:14px 22px;border-radius:14px;border:0;background:#ef4444;color:#fff;font:700 17px system-ui;text-decoration:none}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<button class="bt" id="l" data-k="l">&#9664;</button>
+<button class="bt" id="r" data-k="r">&#9654;</button>
+<button class="bt" id="b" data-k="b">FRENO</button>
+<button class="bt" id="g" data-k="g">GAS</button>
+<div id="res"></div>
+<script src="f1.js"></script>
+<script>if(typeof reset!=='function'){document.body.insertAdjacentHTML('beforeend','<div style="position:fixed;left:0;right:0;top:0;background:#fff;color:#b00020;padding:12px;font:15px sans-serif">Falta el archivo f1.js: súbelo junto a f1.html</div>')}</script>
+</body>
+</html>
