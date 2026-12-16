@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Repartidor</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#4b8f4f;touch-action:none;user-select:none;-webkit-user-select:none;font-family:system-ui,sans-serif}
+canvas{display:block;width:100%;height:100%}
+.bt{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));width:72px;height:72px;border-radius:50%;border:3px solid rgba(255,255,255,.85);background:rgba(0,0,0,.35);color:#fff;font:800 13px system-ui;touch-action:none;-webkit-tap-highlight-color:transparent}
+.bt:active{background:rgba(255,255,255,.35)}
+#l{left:12px}#r{left:92px}#b{right:92px;border-color:#f87171}#g{right:12px;border-color:#4ade80}
+#d{display:none;position:fixed;left:50%;bottom:max(100px,calc(env(safe-area-inset-bottom) + 90px));transform:translateX(-50%);padding:16px 30px;border-radius:16px;border:0;background:#22c55e;color:#fff;font:800 20px system-ui;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+#fin{display:none;position:fixed;left:50%;top:8px;transform:translateX(-50%);padding:8px 14px;border-radius:12px;border:2px solid rgba(255,255,255,.8);background:rgba(0,0,0,.4);color:#fff;font:700 13px system-ui}
+#ov{position:fixed;inset:0;background:rgba(15,23,42,.8);color:#fff;text-align:center;padding-top:14vh;overflow:auto}
+#ov h1{font-size:38px;margin:0 0 8px}#ov p{margin:6px 16px;font-size:18px;opacity:.9}
+#ov button{margin-top:22px;padding:16px 28px;border-radius:16px;border:0;background:#22c55e;color:#fff;font:800 20px system-ui}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<button class="bt" id="l" data-k="l">&#9664;</button>
+<button class="bt" id="r" data-k="r">&#9654;</button>
+<button class="bt" id="b" data-k="b">FRENO</button>
+<button class="bt" id="g" data-k="g">GAS</button>
+<button id="d">ENTREGAR</button>
+<button id="fin">Terminar reparto</button>
+<div id="ov"></div>
+<script src="repartidor.js"></script>
+<script>if(typeof start!=='function'){document.body.insertAdjacentHTML('beforeend','<div style="position:fixed;left:0;right:0;top:0;background:#fff;color:#b00020;padding:12px;font:15px sans-serif">Falta el archivo repartidor.js: súbelo junto a repartidor.html</div>')}</script>
+</body>
+</html>
